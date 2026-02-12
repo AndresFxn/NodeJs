@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Virtual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛒 Tienda Virtual</h1>
+      <p>Sistema de gestión de productos y clientes</p>
+      <div class="header-info">
+        <div class="info-item">
+          <span class="icon">ℹ️</span>
+          <div>
+            <strong>Ficha:</strong> 3146019<br>
+            <strong>Desarrolladores:</strong> Cristopher Guzman & Andres Forero
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="icon">📧</span>
+          <strong>Contacto:</strong> <span id="emailContacto"></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="section">
+      <h2>📦 Productos</h2>
+      
+      <div class="search-box">
+        <input type="text" id="buscarProductoNombre" placeholder="Buscar producto por nombre...">
+        <button onclick="buscarProductoPorNombre()">🔍 Buscar</button>
+      </div>
+
+      <div class="search-box">
+        <input type="number" id="productoId" placeholder="Buscar por ID">
+        <button onclick="buscarProducto()">🔍 Buscar por ID</button>
+      </div>
+
+      <div id="producto" class="resultado"></div>
+      
+      <h3>Lista completa de productos</h3>
+      <div id="productos" class="lista"></div>
+    </div>
+
+    <div class="section">
+      <h2>👥 Clientes</h2>
+      
+      <div class="search-box">
+        <input type="text" id="buscarClienteNombre" placeholder="Buscar cliente por nombre o apellido...">
+        <button onclick="buscarClientePorNombre()">🔍 Buscar</button>
+      </div>
+
+      <div class="search-box">
+        <input type="number" id="clienteId" placeholder="Buscar por ID">
+        <button onclick="buscarCliente()">🔍 Buscar por ID</button>
+      </div>
+
+      <div id="cliente" class="resultado"></div>
+      
+      <h3>Lista completa de clientes</h3>
+      <div id="clientes" class="lista"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
